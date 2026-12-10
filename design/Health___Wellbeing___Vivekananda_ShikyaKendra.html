@@ -1,0 +1,293 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Health &amp; Wellbeing — Vivekananda ShikyaKendra</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="00ac34547b2387b2===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy': '#0B1440',
+        'on-navy': '#FFFFFF',
+        'lime': '#C8F56A',
+        'on-lime': '#0B1440',
+        'sky-blue': '#A9CCFF',
+        'on-sky-blue': '#0B1440',
+        'saffron': '#E87722',
+        'on-saffron': '#111318',
+        'headline-muted': '#8A8F9E',
+        'body-grey': '#46464F',
+        'divider': '#E4E1E6',
+        'light-primary': '#0B1440',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F1743',
+        'light-on-primary-container': '#DEE0FF',
+        'light-secondary': '#4B6700',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#C8F56A',
+        'light-on-secondary-container': '#0B1440',
+        'light-tertiary': '#00315B',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#A9CCFF',
+        'light-on-tertiary-container': '#0B1440',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#111318',
+        'light-surface': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F8FA',
+        'light-surface-container': '#F0F2F5',
+        'light-surface-container-high': '#EAECEF',
+        'light-on-surface': '#111318',
+        'light-on-surface-variant': '#46464F',
+        'light-outline': '#767680',
+        'light-outline-variant': '#E4E1E6',
+        'dark-primary': '#BCC3F9',
+        'dark-on-primary': '#0B1440',
+        'dark-primary-container': '#0B1440',
+        'dark-on-primary-container': '#DEE0FF',
+        'dark-secondary': '#C8F56A',
+        'dark-on-secondary': '#0B1440',
+        'dark-background': '#0B1440',
+        'dark-on-background': '#FFFFFF',
+        'dark-surface': '#0B1440',
+        'dark-surface-container-low': '#131D52',
+        'dark-surface-container': '#1B2660',
+        'dark-on-surface': '#FFFFFF',
+        'dark-on-surface-variant': '#C6C5D0',
+        'dark-outline': '#7981B2',
+        'dark-outline-variant': '#252D59',
+      },
+      borderRadius: {
+        'none': '0px',
+        'xs': '2px',
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-md': '64px',
+        'section-lg': '96px',
+        'page-margin-desktop': '64px',
+        'page-margin-mobile': '20px',
+      },
+      fontFamily: {
+        'stat': ['"Montserrat"', 'sans-serif'],
+        'display': ['"Montserrat"', 'sans-serif'],
+        'headline': ['"Montserrat"', 'sans-serif'],
+        'title': ['"Montserrat"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Montserrat"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'stat-xl': ['72px', { lineHeight: '72px', letterSpacing: '-2.16px', fontWeight: '300' }],
+        'stat-xl-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.96px', fontWeight: '300' }],
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-1.92px', fontWeight: '300' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.64px', fontWeight: '300' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '-1.2px', fontWeight: '300' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.56px', fontWeight: '300' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.72px', fontWeight: '300' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.48px', fontWeight: '300' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.42px', fontWeight: '400' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-md': ['13px', { lineHeight: '16px', letterSpacing: '0.26px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '1.32px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.48px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600&amp;family=Montserrat:wght@300;400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <header class="sticky top-0 z-40 bg-light-surface border-b border-divider">
+    <div class="max-w-[1440px] mx-auto px-page-margin-desktop h-20 flex items-center justify-between gap-gutter-lg">
+      <a href="../home/Home.html" class="flex items-center gap-gutter-sm shrink-0">
+        <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true"><rect width="36" height="36" rx="4" fill="#0B1440"></rect><path d="M18 7L26 14.5L18 22L10 14.5L18 7Z" stroke="#C8F56A" stroke-width="2"></path><circle cx="18" cy="25.5" r="2.5" fill="#E87722"></circle></svg>
+        <div class="flex flex-col"><span class="font-headline text-title-lg text-navy leading-none">Vivekananda</span><span class="font-label text-label-sm uppercase text-body-grey">ShikyaKendra</span></div>
+      </a>
+      <nav aria-label="Primary Navigation" class="flex items-center gap-gutter-xl">
+        <a href="../learning-and-classes/LearningAndClasses.html" class="font-label text-label-md text-navy border-b-2 border-lime py-2">What We Do</a>
+        <a href="../our-story/OurStory.html" class="font-label text-label-md text-light-on-surface hover:text-navy py-2">About Us</a>
+        <a href="../insights/Insights.html" class="font-label text-label-md text-light-on-surface hover:text-navy py-2">Insight &amp; Resources</a>
+        <a href="../impact/Impact.html" class="font-label text-label-md text-light-on-surface hover:text-navy py-2">Impact</a>
+        <a href="../contact/Contact.html" class="font-label text-label-md text-light-on-surface hover:text-navy py-2">Contact</a>
+      </nav>
+      <a href="../admissions/Admissions.html" class="inline-flex items-center gap-gutter-sm bg-lime text-on-lime hover:bg-sky-blue transition-colors duration-state-change px-gutter-md py-3 rounded-sm font-label text-label-md shrink-0">
+        <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span><span>Admissions</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="min-h-screen">
+    <section class="pt-section-lg pb-gutter-xl">
+      <div class="max-w-[1440px] mx-auto px-page-margin-desktop grid grid-cols-12 gap-gutter-xl items-end">
+        <div class="col-span-7 flex flex-col gap-gutter-lg">
+          <div class="inline-flex items-center gap-gutter-sm">
+            <span class="w-1.5 h-1.5 bg-light-on-surface inline-block" aria-hidden="true"></span>
+            <span class="font-label text-label-sm uppercase text-light-on-surface">Health &amp; Wellbeing</span>
+          </div>
+          <h1 class="font-display text-display-lg text-light-on-surface text-balance">
+            Healthy bodies <span class="text-headline-muted">anchor joyful, fearless minds.</span>
+          </h1>
+        </div>
+        <div class="col-span-5 flex flex-col gap-gutter-lg pb-2">
+          <p class="font-body text-body-lg text-body-grey text-pretty">
+            Every school day begins with morning yoga, clean drinking water, freshly cooked mid-day nutrition, and attentive care for every child&#39;s physical and emotional wellbeing.
+          </p>
+          <div>
+            <a href="#health-stats" class="inline-flex items-center gap-gutter-sm bg-lime text-on-lime hover:bg-sky-blue transition-colors duration-state-change px-gutter-md py-3 rounded-sm font-label text-label-md">
+              <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span><span>Explore Our Impact</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pb-section-lg">
+      <div class="max-w-[1440px] mx-auto px-page-margin-desktop">
+        <div class="relative rounded-md overflow-hidden h-[560px] bg-navy">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCtjLNZxq2g2-4lCCEXoS_kTfnATC-P4nzAcDkPHXEeUp_Id0DTh0qcvn8JBGiNZtJ1h-qACgRbIAXKBrZlyOm6JkSavL0ttL5GKfPYHlJ_heC92pwDslo6z0Y6zTL9GxsXJMjEIl1nwBOwU6hAawghRYl56rQnhAGoFACiO5nmz80pV9DX2loqjA9zgYZ3oB8L2koCW0LBADyVvXllgrv5LIMGxrib5_W8TS_p5BI-GVc9YT-4GJPyZgLALA" alt="Children practicing morning yoga on the school lawn" class="w-full h-full object-cover" data-stitch-original-src="375e6dd33f5c2ad6===../../images/commitment_health.jpg">
+          <div class="absolute inset-0 bg-gradient-to-t from-navy/60 via-transparent to-transparent"></div>
+          <div class="absolute bottom-8 left-8 flex flex-col gap-gutter-xs w-64">
+            <span class="font-mono text-mono-sm text-on-navy uppercase">Morning Yoga &amp; PT · 02 / 05</span>
+            <div class="w-full h-1 bg-on-navy/35 overflow-hidden"><div class="w-3/4 h-full bg-on-navy"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Photo Strip -->
+    <section class="border-t border-b border-divider py-section-lg">
+      <div class="max-w-[1440px] mx-auto px-page-margin-desktop">
+        <div class="grid grid-cols-12 gap-gutter-lg mb-gutter-xl">
+          <div class="col-span-4"><span class="font-label text-label-sm uppercase text-light-on-surface">Daily Care</span></div>
+          <div class="col-span-8">
+            <h2 class="font-display text-display-md text-light-on-surface">Nourishment, hygiene, <span class="text-headline-muted">and active play.</span></h2>
+          </div>
+        </div>
+        <div class="grid grid-cols-3 gap-gutter-lg">
+          <div class="flex flex-col gap-2">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDAfLCdsX8eRc_ZqYfnUXD1kqAImMbvVTzGyjKBNM80RjbfK6xIOy4ySDD9Y8QkgyjzdLoEH07dBYDCUgX4h6RqxqXv6pxnv_wPJkX9DHBP6ES6IlJDtUeoK5lWhQvW6_vgIF8KunJEpKm-34nFUAj-wLbGyLZO7-FpdAuZLlczyiwTy67bshkua2FTngyBjbHjWnpuXuknhSLkShx5rKUUuiDZ63915DXgiOqto77Ut1s7vPlUrqlAPevbZYk" alt="Nutritious mid-day meal" class="w-full h-[300px] object-cover rounded-sm" data-stitch-original-src="e8e4276e540d1cc4===../../images/health_midday_meal.jpg">
+            <span class="font-label text-label-sm uppercase text-navy">01 · Mid-Day Meal</span>
+          </div>
+          <div class="flex flex-col gap-2 mt-8">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCtjLNZxq2g2-4lCCEXoS_kTfnATC-P4nzAcDkPHXEeUp_Id0DTh0qcvn8JBGiNZtJ1h-qACgRbIAXKBrZlyOm6JkSavL0ttL5GKfPYHlJ_heC92pwDslo6z0Y6zTL9GxsXJMjEIl1nwBOwU6hAawghRYl56rQnhAGoFACiO5nmz80pV9DX2loqjA9zgYZ3oB8L2koCW0LBADyVvXllgrv5LIMGxrib5_W8TS_p5BI-GVc9YT-4GJPyZgLALA" alt="Morning yoga session" class="w-full h-[300px] object-cover rounded-sm" data-stitch-original-src="375e6dd33f5c2ad6===../../images/commitment_health.jpg">
+            <span class="font-label text-label-sm uppercase text-navy">02 · Yoga &amp; Sports</span>
+          </div>
+          <div class="flex flex-col gap-2">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCBr8HIxuetRV2D0kEguNL1NH_2XvZvExNiAqtW5V5ZLhr-hjE9_0hiOsW5DnmmTqeO5CyzSPpqbkJr2alTiQUrba4GLu_Eg0dncpoMUy-ChdEUB7psUJtggJNFgyTH0G79LXI15C1raTdPBKSs21WKO4XRkUnja-AVeymiXhLYSACl4gI9opOkXsYp9whk8GAIS4UmTocPB7lMqsKiMfcP2xcvDcTcHQZnyqO229Vi4Im4Y4nSbrJzUK4kW_O5pQ" alt="Smiling healthy children" class="w-full h-[300px] object-cover rounded-sm" data-stitch-original-src="d7f59473bbc3aa81===../../images/hero_school_children.jpg">
+            <span class="font-label text-label-sm uppercase text-navy">03 · Child Wellbeing</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Grid -->
+    <section id="health-stats" class="border-b border-divider py-section-lg bg-light-surface-container-low">
+      <div class="max-w-[1440px] mx-auto px-page-margin-desktop">
+        <div class="grid grid-cols-3 border-t border-l border-divider bg-light-surface">
+          <div class="p-gutter-xl border-r border-b border-divider">
+            <div class="font-stat text-stat-xl text-navy tabular-nums">[Add real number]</div>
+            <p class="font-title text-title-lg text-light-on-surface mt-2">Meals Served Annually</p>
+            <p class="font-body text-body-md text-body-grey mt-1">Freshly prepared hot mid-day meals</p>
+          </div>
+          <div class="p-gutter-xl border-r border-b border-divider">
+            <div class="font-stat text-stat-xl text-navy tabular-nums">[Add real number]</div>
+            <p class="font-title text-title-lg text-light-on-surface mt-2">Health Check-ups Done</p>
+            <p class="font-body text-body-md text-body-grey mt-1">Vision, dental &amp; growth screenings</p>
+          </div>
+          <div class="p-gutter-xl border-r border-b border-divider">
+            <div class="font-stat text-stat-xl text-navy tabular-nums">[Add real number]</div>
+            <p class="font-title text-title-lg text-light-on-surface mt-2">Annual Sports Days</p>
+            <p class="font-body text-body-md text-body-grey mt-1">Track, kho-kho &amp; team games</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Programme Blocks -->
+    <section class="border-b border-divider py-section-lg">
+      <div class="max-w-[1440px] mx-auto px-page-margin-desktop grid grid-cols-12 gap-gutter-lg">
+        <div class="col-span-4"><span class="font-label text-label-sm uppercase text-light-on-surface">Wellbeing Pillars</span></div>
+        <div class="col-span-8 flex flex-col divide-y divide-divider border-t border-b border-divider">
+          <article class="py-gutter-xl flex flex-col gap-gutter-md">
+            <h3 class="font-display text-display-md text-light-on-surface">Nutritious <span class="text-headline-muted">Mid-Day Meal</span></h3>
+            <p class="font-body text-body-lg text-body-grey">Balanced rice, dal, seasonal vegetables from our school garden, and clean filtered drinking water served in hygienic stainless-steel dining halls.</p>
+            <div><button type="button" onclick="this.nextElementSibling.classList.toggle(&#39;hidden&#39;)" class="inline-flex items-center gap-gutter-sm bg-lime text-on-lime hover:bg-sky-blue px-gutter-md py-3 rounded-sm font-label text-label-md"><span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span><span>More Details</span></button><p class="hidden mt-3 text-body-md text-body-grey">Weekly menu rotated with local nutrition guidance and parent committee oversight.</p></div>
+          </article>
+          <article class="py-gutter-xl flex flex-col gap-gutter-md">
+            <h3 class="font-display text-display-md text-light-on-surface">Regular Health <span class="text-headline-muted">Check-Ups &amp; Hygiene</span></h3>
+            <p class="font-body text-body-lg text-body-grey">Bi-annual medical camps with Bahanaga community health doctors, handwashing stations before every meal, and personal hygiene habits.</p>
+            <div><button type="button" onclick="this.nextElementSibling.classList.toggle(&#39;hidden&#39;)" class="inline-flex items-center gap-gutter-sm bg-lime text-on-lime hover:bg-sky-blue px-gutter-md py-3 rounded-sm font-label text-label-md"><span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span><span>More Details</span></button><p class="hidden mt-3 text-body-md text-body-grey">Individual student health cards shared with parents after every screening.</p></div>
+          </article>
+          <article class="py-gutter-xl flex flex-col gap-gutter-md">
+            <h3 class="font-display text-display-md text-light-on-surface">Yoga, P.E. <span class="text-headline-muted">&amp; Child Counselling</span></h3>
+            <p class="font-body text-body-lg text-body-grey">Daily pranayama and Surya Namaskar, outdoor playground games, and a safe, empathetic listening space for every child&#39;s emotional wellbeing.</p>
+            <div><button type="button" onclick="this.nextElementSibling.classList.toggle(&#39;hidden&#39;)" class="inline-flex items-center gap-gutter-sm bg-lime text-on-lime hover:bg-sky-blue px-gutter-md py-3 rounded-sm font-label text-label-md"><span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span><span>More Details</span></button><p class="hidden mt-3 text-body-md text-body-grey">Trained child-safety nodal teacher available throughout school hours.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-section-lg">
+      <div class="max-w-[1440px] mx-auto px-page-margin-desktop grid grid-cols-12 gap-gutter-lg items-center">
+        <div class="col-span-4"><span class="font-label text-label-sm uppercase text-light-on-surface">Join Our Mission</span></div>
+        <div class="col-span-8 flex flex-col gap-gutter-lg">
+          <h2 class="font-display text-display-lg text-light-on-surface">Collaborate <span class="text-headline-muted">With Us</span></h2>
+          <p class="font-body text-body-lg text-body-grey max-w-2xl">Support our mid-day nutrition kitchen or volunteer for our seasonal health check-up camps in Kuruda.</p>
+          <div><a href="../contact/Contact.html" class="inline-flex items-center gap-gutter-sm bg-lime text-on-lime hover:bg-sky-blue px-gutter-md py-3 rounded-sm font-label text-label-md"><span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span><span>Contact Us</span></a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-navy text-on-navy pt-section-lg pb-32">
+    <div class="max-w-[1440px] mx-auto px-page-margin-desktop flex flex-col gap-gutter-lg">
+      <div class="flex items-center justify-between border-b border-dark-outline-variant pb-gutter-lg">
+        <span class="font-headline text-title-lg text-on-navy">Vivekananda ShikyaKendra</span>
+        <span class="font-body text-body-md text-dark-on-surface-variant">Kuruda, Bahanaga, Balasore, Odisha</span>
+      </div>
+      <div class="flex items-center justify-between text-body-md text-dark-on-surface-variant">
+        <span>© 2026 Vivekananda ShikyaKendra. All Rights Reserved.</span><span>Website by [Name]</span>
+      </div>
+    </div>
+  </footer>
+
+
+</body></html>

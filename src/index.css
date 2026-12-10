@@ -1,0 +1,181 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #0B1440;
+  --color-on-navy: #FFFFFF;
+  --color-lime: #C8F56A;
+  --color-on-lime: #0B1440;
+  --color-sky-blue: #A9CCFF;
+  --color-on-sky-blue: #0B1440;
+  --color-saffron: #E87722;
+  --color-on-saffron: #111318;
+  --color-headline-muted: #8A8F9E;
+  --color-body-grey: #46464F;
+  --color-divider: #E4E1E6;
+
+  --color-light-primary: #0B1440;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #0F1743;
+  --color-light-on-primary-container: #DEE0FF;
+  --color-light-secondary: #4B6700;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #C8F56A;
+  --color-light-on-secondary-container: #0B1440;
+  --color-light-tertiary: #00315B;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #A9CCFF;
+  --color-light-on-tertiary-container: #0B1440;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-background: #FFFFFF;
+  --color-light-on-background: #111318;
+  --color-light-surface: #FFFFFF;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F7F8FA;
+  --color-light-surface-container: #F0F2F5;
+  --color-light-surface-container-high: #EAECEF;
+  --color-light-on-surface: #111318;
+  --color-light-on-surface-variant: #46464F;
+  --color-light-outline: #767680;
+  --color-light-outline-variant: #E4E1E6;
+
+  --color-dark-primary: #BCC3F9;
+  --color-dark-on-primary: #0B1440;
+  --color-dark-primary-container: #0B1440;
+  --color-dark-on-primary-container: #DEE0FF;
+  --color-dark-secondary: #C8F56A;
+  --color-dark-on-secondary: #0B1440;
+  --color-dark-background: #0B1440;
+  --color-dark-on-background: #FFFFFF;
+  --color-dark-surface: #0B1440;
+  --color-dark-surface-container-low: #131D52;
+  --color-dark-surface-container: #1B2660;
+  --color-dark-on-surface: #FFFFFF;
+  --color-dark-on-surface-variant: #C6C5D0;
+  --color-dark-outline: #7981B2;
+  --color-dark-outline-variant: #252D59;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section-md: 64px;
+  --spacing-section-lg: 96px;
+  --spacing-page-margin-desktop: 64px;
+  --spacing-page-margin-mobile: 20px;
+
+  --font-stat: "Montserrat", sans-serif;
+  --font-display: "Montserrat", sans-serif;
+  --font-headline: "Montserrat", sans-serif;
+  --font-title: "Montserrat", sans-serif;
+  --font-body: "Commissioner", sans-serif;
+  --font-label: "Montserrat", sans-serif;
+  --font-mono: "Spline Sans Mono", monospace;
+
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+
+  --transition-duration-state-change: 150ms;
+  --transition-duration-surface-enter: 280ms;
+  --transition-duration-surface-exit: 180ms;
+}
+
+@layer utilities {
+  .text-stat-xl {
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+    line-height: 1;
+    letter-spacing: -0.03em;
+    font-weight: 300;
+  }
+  .text-display-lg {
+    font-size: clamp(2.25rem, 4.4vw, 4rem);
+    line-height: 1.06;
+    letter-spacing: -0.03em;
+    font-weight: 300;
+  }
+  .text-display-md {
+    font-size: clamp(1.85rem, 3.3vw, 3rem);
+    line-height: 1.12;
+    letter-spacing: -0.025em;
+    font-weight: 300;
+  }
+  .text-headline-lg {
+    font-size: clamp(1.5rem, 2.5vw, 2.25rem);
+    line-height: 1.17;
+    letter-spacing: -0.02em;
+    font-weight: 300;
+  }
+  .text-headline-md {
+    font-size: clamp(1.375rem, 2vw, 1.75rem);
+    line-height: 1.21;
+    letter-spacing: -0.015em;
+    font-weight: 400;
+  }
+  .text-title-lg {
+    font-size: 1.25rem;
+    line-height: 1.4;
+    letter-spacing: -0.01em;
+    font-weight: 500;
+  }
+  .text-body-lg {
+    font-size: 1rem;
+    line-height: 1.625;
+    letter-spacing: 0px;
+    font-weight: 400;
+  }
+  .text-body-md {
+    font-size: 0.875rem;
+    line-height: 1.57;
+    letter-spacing: 0px;
+    font-weight: 400;
+  }
+  .text-label-md {
+    font-size: 0.8125rem;
+    line-height: 1rem;
+    letter-spacing: 0.02em;
+    font-weight: 600;
+  }
+  .text-label-sm {
+    font-size: 0.6875rem;
+    line-height: 0.875rem;
+    letter-spacing: 0.12em;
+    font-weight: 700;
+  }
+  .text-mono-sm {
+    font-size: 0.75rem;
+    line-height: 1rem;
+    letter-spacing: 0.04em;
+    font-weight: 500;
+  }
+}
+
+html {
+  scroll-behavior: auto;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

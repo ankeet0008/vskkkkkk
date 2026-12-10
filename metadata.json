@@ -1,0 +1,6 @@
+{
+  "name": "Vivekananda ShikyaKendra",
+  "description": "Official web application for Vivekananda ShikyaKendra, an elementary school in Kuruda, Bahanaga, Balasore, Odisha nurturing fearless minds from Balvatika through Class 5.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

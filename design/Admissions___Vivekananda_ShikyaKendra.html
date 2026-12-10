@@ -1,0 +1,252 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admissions — Vivekananda ShikyaKendra</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="00ac34547b2387b2===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy': '#0B1440',
+        'on-navy': '#FFFFFF',
+        'lime': '#C8F56A',
+        'on-lime': '#0B1440',
+        'sky-blue': '#A9CCFF',
+        'on-sky-blue': '#0B1440',
+        'saffron': '#E87722',
+        'on-saffron': '#111318',
+        'headline-muted': '#8A8F9E',
+        'body-grey': '#46464F',
+        'divider': '#E4E1E6',
+        'light-primary': '#0B1440',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F1743',
+        'light-on-primary-container': '#DEE0FF',
+        'light-secondary': '#4B6700',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#C8F56A',
+        'light-on-secondary-container': '#0B1440',
+        'light-tertiary': '#00315B',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#A9CCFF',
+        'light-on-tertiary-container': '#0B1440',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#111318',
+        'light-surface': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F8FA',
+        'light-surface-container': '#F0F2F5',
+        'light-surface-container-high': '#EAECEF',
+        'light-on-surface': '#111318',
+        'light-on-surface-variant': '#46464F',
+        'light-outline': '#767680',
+        'light-outline-variant': '#E4E1E6',
+        'dark-primary': '#BCC3F9',
+        'dark-on-primary': '#0B1440',
+        'dark-primary-container': '#0B1440',
+        'dark-on-primary-container': '#DEE0FF',
+        'dark-secondary': '#C8F56A',
+        'dark-on-secondary': '#0B1440',
+        'dark-background': '#0B1440',
+        'dark-on-background': '#FFFFFF',
+        'dark-surface': '#0B1440',
+        'dark-surface-container-low': '#131D52',
+        'dark-surface-container': '#1B2660',
+        'dark-on-surface': '#FFFFFF',
+        'dark-on-surface-variant': '#C6C5D0',
+        'dark-outline': '#7981B2',
+        'dark-outline-variant': '#252D59',
+      },
+      borderRadius: {
+        'none': '0px',
+        'xs': '2px',
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-md': '64px',
+        'section-lg': '96px',
+        'page-margin-desktop': '64px',
+        'page-margin-mobile': '20px',
+      },
+      fontFamily: {
+        'stat': ['"Montserrat"', 'sans-serif'],
+        'display': ['"Montserrat"', 'sans-serif'],
+        'headline': ['"Montserrat"', 'sans-serif'],
+        'title': ['"Montserrat"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Montserrat"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'stat-xl': ['72px', { lineHeight: '72px', letterSpacing: '-2.16px', fontWeight: '300' }],
+        'stat-xl-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.96px', fontWeight: '300' }],
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-1.92px', fontWeight: '300' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.64px', fontWeight: '300' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '-1.2px', fontWeight: '300' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.56px', fontWeight: '300' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.72px', fontWeight: '300' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.48px', fontWeight: '300' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.42px', fontWeight: '400' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-md': ['13px', { lineHeight: '16px', letterSpacing: '0.26px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '1.32px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.48px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600&amp;family=Montserrat:wght@300;400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <header class="sticky top-0 z-40 bg-light-surface border-b border-divider">
+    <div class="max-w-[1440px] mx-auto px-page-margin-desktop h-20 flex items-center justify-between gap-gutter-lg">
+      <a href="../home/Home.html" class="flex items-center gap-gutter-sm shrink-0">
+        <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true"><rect width="36" height="36" rx="4" fill="#0B1440"></rect><path d="M18 7L26 14.5L18 22L10 14.5L18 7Z" stroke="#C8F56A" stroke-width="2"></path><circle cx="18" cy="25.5" r="2.5" fill="#E87722"></circle></svg>
+        <div class="flex flex-col"><span class="font-headline text-title-lg text-navy leading-none">Vivekananda</span><span class="font-label text-label-sm uppercase text-body-grey">ShikyaKendra</span></div>
+      </a>
+      <nav aria-label="Primary Navigation" class="flex items-center gap-gutter-xl">
+        <a href="../learning-and-classes/LearningAndClasses.html" class="font-label text-label-md text-light-on-surface hover:text-navy py-2">What We Do</a>
+        <a href="../our-story/OurStory.html" class="font-label text-label-md text-light-on-surface hover:text-navy py-2">About Us</a>
+        <a href="../insights/Insights.html" class="font-label text-label-md text-light-on-surface hover:text-navy py-2">Insight &amp; Resources</a>
+        <a href="../impact/Impact.html" class="font-label text-label-md text-light-on-surface hover:text-navy py-2">Impact</a>
+        <a href="../contact/Contact.html" class="font-label text-label-md text-light-on-surface hover:text-navy py-2">Contact</a>
+      </nav>
+      <a href="#enquiry-form" class="inline-flex items-center gap-gutter-sm bg-lime text-on-lime hover:bg-sky-blue px-gutter-md py-3 rounded-sm font-label text-label-md shrink-0">
+        <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span><span>Admissions</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="min-h-screen">
+    <!-- Hero -->
+    <section class="relative w-full min-h-[480px] flex items-end bg-navy overflow-hidden">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrBHNIA5Qql9F0ektvL0-vPJAsWSbo63Hi3oBRhMHh_PWZKPmaXsMJeCl7xBaomH_oNPlNJkjn9IzjwHyQwJmInwvYNvQsiREtrHoAiAuMdUmQLMa7mpoBure49aKoCH7OxyT8aOxW9QVMBCSQEFcWlTyY6ZET5uvHarvdju7lPboRkIP--KFgWBoWkrykVWp3ImLKMscSbkQw9U44Ni6sRGz7Ziq8GXw2oafFQ_yxxcPAbgEs0KxOqETvliNrOj" alt="Smiling Indian primary school student" class="absolute inset-0 w-full h-full object-cover opacity-50" data-stitch-original-src="408ced1b3e384b21===../../images/featured_admissions.jpg">
+      <div class="relative z-10 max-w-[1440px] w-full mx-auto px-page-margin-desktop py-section-lg">
+        <span class="font-label text-label-sm uppercase text-lime">Admissions 2026–27</span>
+        <h1 class="font-display text-display-lg text-on-navy mt-2">Begin your child&#39;s journey.</h1>
+      </div>
+    </section>
+
+    <!-- How to Apply (4 Numbered Steps) -->
+    <section class="py-section-lg border-b border-divider">
+      <div class="max-w-[1440px] mx-auto px-page-margin-desktop">
+        <h2 class="font-display text-display-md text-light-on-surface mb-gutter-xl">How to Apply</h2>
+        <div class="grid grid-cols-4 gap-gutter-lg">
+          <div class="border border-divider p-gutter-lg rounded-sm"><span class="font-mono text-mono-sm text-navy">01</span><h3 class="font-title text-title-lg mt-2">Submit Enquiry</h3><p class="font-body text-body-md text-body-grey mt-1">Fill out the online enquiry form below or visit the Kuruda school office.</p></div>
+          <div class="border border-divider p-gutter-lg rounded-sm"><span class="font-mono text-mono-sm text-navy">02</span><h3 class="font-title text-title-lg mt-2">Campus Interaction</h3><p class="font-body text-body-md text-body-grey mt-1">Visit with your child for an informal, welcoming classroom tour.</p></div>
+          <div class="border border-divider p-gutter-lg rounded-sm"><span class="font-mono text-mono-sm text-navy">03</span><h3 class="font-title text-title-lg mt-2">Document Verification</h3><p class="font-body text-body-md text-body-grey mt-1">Submit birth certificate, Aadhaar copy, and previous report card if applicable.</p></div>
+          <div class="border border-divider p-gutter-lg rounded-sm"><span class="font-mono text-mono-sm text-navy">04</span><h3 class="font-title text-title-lg mt-2">Enrolment Confirmation</h3><p class="font-body text-body-md text-body-grey mt-1">Complete fee registration and receive uniform &amp; booklist details.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Eligibility, Documents, Dates, Fees -->
+    <section class="py-section-lg border-b border-divider bg-light-surface-container-low">
+      <div class="max-w-[1440px] mx-auto px-page-margin-desktop grid grid-cols-2 gap-gutter-xl">
+        <div class="bg-light-surface border border-divider p-gutter-xl rounded-sm">
+          <h3 class="font-headline text-headline-md text-light-on-surface mb-gutter-md">Eligibility &amp; Age by Class</h3>
+          <ul class="divide-y divide-divider font-body text-body-md text-body-grey">
+            <li class="py-2 flex justify-between"><span>Balvatika (Pre-Primary)</span><span class="font-mono text-navy">3+ to 5 years</span></li>
+            <li class="py-2 flex justify-between"><span>Class 1</span><span class="font-mono text-navy">6+ years (NEP aligned)</span></li>
+            <li class="py-2 flex justify-between"><span>Classes 2 – 5</span><span class="font-mono text-navy">7 to 11 years</span></li>
+          </ul>
+        </div>
+        <div class="bg-light-surface border border-divider p-gutter-xl rounded-sm">
+          <h3 class="font-headline text-headline-md text-light-on-surface mb-gutter-md">Documents &amp; Fee Overview</h3>
+          <ul class="list-disc pl-5 font-body text-body-md text-body-grey flex flex-col gap-2">
+            <li>Birth Certificate &amp; 3 Passport-size Photos</li>
+            <li>Transfer Certificate (for Classes 2–5)</li>
+            <li>Important Dates: Forms open [DD Month] · Term starts [DD Month]</li>
+            <li>Annual &amp; Monthly Tuition: [Add fee structure] · Merit scholarships available</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQs Accordion -->
+    <section class="py-section-lg border-b border-divider">
+      <div class="max-w-[1440px] mx-auto px-page-margin-desktop grid grid-cols-12 gap-gutter-xl">
+        <div class="col-span-4"><h2 class="font-display text-display-md text-light-on-surface">Frequently Asked <span class="text-headline-muted">Questions</span></h2></div>
+        <div class="col-span-8 divide-y divide-divider border-t border-b border-divider">
+          <div class="py-gutter-md">
+            <button type="button" onclick="this.nextElementSibling.classList.toggle(&#39;hidden&#39;)" class="w-full flex items-center justify-between text-left font-title text-title-lg text-light-on-surface"><span>What is the medium of instruction?</span><span class="material-symbols-outlined text-navy" aria-hidden="true">add</span></button>
+            <p class="hidden mt-2 font-body text-body-md text-body-grey">Bilingual foundation in Odia and English, ensuring children read and speak both languages confidently.</p>
+          </div>
+          <div class="py-gutter-md">
+            <button type="button" onclick="this.nextElementSibling.classList.toggle(&#39;hidden&#39;)" class="w-full flex items-center justify-between text-left font-title text-title-lg text-light-on-surface"><span>Is school transport available from nearby villages?</span><span class="material-symbols-outlined text-navy" aria-hidden="true">add</span></button>
+            <p class="hidden mt-2 font-body text-body-md text-body-grey">Yes, supervised school vans cover Kuruda, Bahanaga, and surrounding panchayats.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Enquiry Form -->
+    <section id="enquiry-form" class="py-section-lg">
+      <div class="max-w-[1440px] mx-auto px-page-margin-desktop grid grid-cols-12 gap-gutter-xl">
+        <div class="col-span-4"><h2 class="font-display text-display-md text-light-on-surface">Admission <span class="text-headline-muted">Enquiry</span></h2></div>
+        <form onsubmit="event.preventDefault(); document.getElementById(&#39;adm-ok&#39;).classList.remove(&#39;hidden&#39;);" class="col-span-8 flex flex-col gap-gutter-md">
+          <div class="grid grid-cols-2 gap-gutter-md">
+            <label class="flex flex-col gap-1"><span class="font-label text-label-md">Parent Name</span><input type="text" required placeholder="Parent / Guardian name" class="border border-divider rounded-sm px-4 py-3 font-body text-body-md focus:border-navy focus:ring-0"></label>
+            <label class="flex flex-col gap-1"><span class="font-label text-label-md">Child Name</span><input type="text" required placeholder="Child&#39;s full name" class="border border-divider rounded-sm px-4 py-3 font-body text-body-md focus:border-navy focus:ring-0"></label>
+          </div>
+          <div class="grid grid-cols-3 gap-gutter-md">
+            <label class="flex flex-col gap-1"><span class="font-label text-label-md">Class Applying For</span><select class="border border-divider rounded-sm px-4 py-3 font-body text-body-md focus:border-navy focus:ring-0"><option>Balvatika</option><option>Class 1</option><option>Class 2</option><option>Class 3</option><option>Class 4</option><option>Class 5</option></select></label>
+            <label class="flex flex-col gap-1"><span class="font-label text-label-md">Phone (+91)</span><input type="tel" required placeholder="+91 98765 43210" class="border border-divider rounded-sm px-4 py-3 font-body text-body-md focus:border-navy focus:ring-0"></label>
+            <label class="flex flex-col gap-1"><span class="font-label text-label-md">Email</span><input type="email" placeholder="parent@example.com" class="border border-divider rounded-sm px-4 py-3 font-body text-body-md focus:border-navy focus:ring-0"></label>
+          </div>
+          <label class="flex flex-col gap-1"><span class="font-label text-label-md">Message</span><textarea rows="4" placeholder="Any questions about timings, transport, or scholarships..." class="border border-divider rounded-sm px-4 py-3 font-body text-body-md focus:border-navy focus:ring-0"></textarea></label>
+          <div class="flex items-center gap-gutter-md">
+            <button type="submit" class="inline-flex items-center gap-gutter-sm bg-lime text-on-lime hover:bg-sky-blue px-gutter-md py-3 rounded-sm font-label text-label-md"><span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span><span>Submit Enquiry</span></button>
+            <span id="adm-ok" class="hidden font-body text-body-md text-navy">Enquiry received — our admissions desk will call you shortly.</span>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-navy text-on-navy pt-section-lg pb-32">
+    <div class="max-w-[1440px] mx-auto px-page-margin-desktop flex items-center justify-between text-body-md text-dark-on-surface-variant">
+      <span>© 2026 Vivekananda ShikyaKendra · Kuruda, Bahanaga, Balasore, Odisha</span>
+      <span>Website by [Name]</span>
+    </div>
+  </footer>
+
+
+</body></html>
